@@ -1,0 +1,9 @@
+[22:05:21] [INFO] Starting WEBX
+[22:05:21] [INFO] Loaded configuration for WEBX
+[22:05:21] [INFO] SUCCESS | Configuration loaded successfully
+[22:05:21] [INFO] Timeout : 15 sec
+[22:05:21] [INFO] Threads : 10
+[22:07:04] [INFO] GET https://example.com
+[22:08:32] [INFO] SUCCESS | WEBX initialized successfully.
+[22:12:07] [INFO] SUCCESS | WEBX initialized successfully.
+[22:14:13] [INFO] SUCCESS | WEBX Started

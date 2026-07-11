@@ -1,0 +1,23 @@
+project:
+  name: WEBX
+  version: "0.1.0"
+  edition: Community
+
+scanner:
+  timeout: 15
+  retries: 2
+  follow_redirects: true
+  verify_ssl: true
+  max_threads: 10
+  max_depth: 3
+
+network:
+  user_agent: "WEBX/0.1"
+
+logging:
+  level: INFO
+  save_logs: true
+  directory: logs/
+
+report:
+  directory: reports/
